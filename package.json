@@ -1,0 +1,9 @@
+{
+  "name": "jsonformatter",
+  "version": "1.0.0",
+  "description": "JSON Tool",
+  "main": "src/index.js",
+  "bin": { "jsonformatter": "./bin/cli.js" },
+  "author": "科技含量",
+  "license": "MIT"
+}
